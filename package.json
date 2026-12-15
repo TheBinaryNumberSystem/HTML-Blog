@@ -1,0 +1,10 @@
+{
+  "name": "html-blog",
+  "version": "1.0.0",
+  "description": "The Code Magazine HTML & CSS blog served locally",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
